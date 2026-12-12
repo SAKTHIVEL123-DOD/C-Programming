@@ -1,0 +1,18 @@
+sakthivel 22 80
+sakthi 20 95
+madhesh 20 100
+arun 21 105
+Student number : 0
+
+Student Name : sakthivel
+Student Rollno : 101
+
+Subject 1 mark: 80
+Subject 2 mark: 50
+Subject 3 mark: 60
+Subject 4 mark: 65
+Subject 5 mark: 70
+Total Marks : 325.00
+Percentage : 65.00
+
+

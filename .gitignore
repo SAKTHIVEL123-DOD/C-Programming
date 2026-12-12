@@ -1,0 +1,13 @@
+# Executable files
+*.exe
+
+# Compiler generated files
+*.i
+*.s
+*.o
+
+# VS Code local settings
+.vscode/
+
+# PDF files
+*.pdf
